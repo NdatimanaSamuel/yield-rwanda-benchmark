@@ -1,0 +1,8 @@
+Model,RMSE (kg/ha),R2
+Random Forest,1168.4,0.941
+ExtraTrees,1254.3,0.932
+Ridge,1377.6,0.918
+HistGradientBoosting,1437.1,0.91
+Linear Regression,1441.5,0.91
+SVR,2432.0,0.743
+KNN (k=5),2609.5,0.704

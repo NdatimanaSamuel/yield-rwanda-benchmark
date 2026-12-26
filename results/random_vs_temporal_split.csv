@@ -1,0 +1,8 @@
+Model,R2_random_split,R2_temporal_split,inflation
+Linear Regression,0.682,0.913,-0.231
+Ridge,0.683,0.943,-0.26
+Random Forest,0.773,0.95,-0.177
+HistGradientBoosting,0.862,0.917,-0.055
+SVR,0.003,-0.077,0.08
+KNN (k=5),0.688,0.746,-0.059
+ExtraTrees,0.718,0.939,-0.221

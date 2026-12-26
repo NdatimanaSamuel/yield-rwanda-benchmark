@@ -1,0 +1,7 @@
+crop,best_model,RMSE_crop_specific,RMSE_unified,winner
+banana,Linear Regression,1488.9,1354.7280961005388,unified
+beans,Ridge,71.2,92.32605987002559,crop-specific
+cassava,Ridge,1840.3,1629.760990034748,unified
+maize,Linear Regression,156.7,150.1313045158051,unified
+potato,SVR,777.3,1448.5466948398005,crop-specific
+sweet_potato,ExtraTrees,490.8,576.1321103844948,crop-specific

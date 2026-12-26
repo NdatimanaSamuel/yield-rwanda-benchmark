@@ -1,0 +1,13 @@
+# ============================================================
+# STEP 0 — Install these once (open Terminal, type each line):
+#
+#   pip3 install pandas numpy matplotlib scikit-learn requests
+#
+# You already have them if the scripts run without errors.
+# ============================================================
+
+pandas
+numpy
+matplotlib
+scikit-learn
+requests
